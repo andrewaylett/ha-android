@@ -1368,6 +1368,12 @@
     <string name="thermostat_tile_n">Thermostat tile #%d</string>
     <string name="thermostat_tile_log_in">Log in to add a thermostat tile</string>
     <string name="thermostat_tile">Thermostat tile</string>
+    <string name="compass_tile_label">Compass</string>
+    <string name="compass_tile_desc">Shows the direction and distance to the 3 nearest Home Assistant locations</string>
+    <string name="compass_tile_title">Nearby</string>
+    <string name="compass_tile_log_in">Log in to use the Compass tile</string>
+    <string name="compass_tile_no_location">Location unavailable</string>
+    <string name="compass_tile_no_locations_found">No locations found</string>
     <string name="climate_heating">Heating</string>
     <string name="climate_cooling">Cooling</string>
     <string name="launcher">Device home screen</string>
